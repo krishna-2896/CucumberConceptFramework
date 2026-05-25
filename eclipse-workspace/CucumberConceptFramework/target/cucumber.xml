@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="0.522" tests="7" skipped="0" failures="7" errors="0" timestamp="2026-05-24T12:18:50.630797800Z">
+<testcase classname="Verifying RedBus SignUP &amp; Login Details" name="Verifying after click on Account option Login Side bar should be displayed" time="0.036">
+<failure/>
+<system-out><![CDATA[
+Given User is on Redbus page................................................undefined
+When User should verify after click on Account option Login Side bar should be displayed.skipped
+]]></system-out>
+</testcase>
+<testcase classname="Verifying RedBus SignUP &amp; Login Details" name="Verifying after click on Close button from Account Option Side bar should be closed" time="0.007">
+<failure/>
+<system-out><![CDATA[
+Given User is on Redbus page................................................undefined
+When User should verify after click on Account option Login Side bar should be displayed.skipped
+Then User should verify after click on close button from Account Option Side bar should be closed.skipped
+]]></system-out>
+</testcase>
+<testcase classname="Verifying RedBus SignUP &amp; Login Details" name="Verifying user click on SignUp option SignUp popup box should be displayed" time="0.003">
+<failure/>
+<system-out><![CDATA[
+Given User is on Redbus page................................................undefined
+When User should verify after click on Account option Login Side bar should be displayed.skipped
+Then User should verify after click on SignUP option then displayed on SignUP popup box "Login to get exciting offers".skipped
+]]></system-out>
+</testcase>
+<testcase classname="Verifying RedBus SignUP &amp; Login Details" name="Verifying user click on Radio button from country code dropdown list then required code select and displayed" time="0.006">
+<failure/>
+<system-out><![CDATA[
+Given User is on Redbus page................................................undefined
+When User should verify after click on Account option Login Side bar should be displayed.skipped
+Then User should verify after click on SignUP option then displayed on SignUP popup box "Login to get exciting offers".skipped
+Then User should verify after click on country code then list should be displayed.skipped
+Then User should verify after click on country code radio btn list should select and displayed.skipped
+]]></system-out>
+</testcase>
+<testcase classname="Verifying RedBus SignUP &amp; Login Details" name="Verifying user enter any letters and numbers in coundry code list search bar related name or code is displayed and selectable - #1.1" time="0.006">
+<failure/>
+<system-out><![CDATA[
+Given User is on Redbus page................................................undefined
+When User should verify after click on Account option Login Side bar should be displayed.skipped
+Then User should verify after click on SignUP option then displayed on SignUP popup box "Login to get exciting offers".skipped
+Then User should verify after click on country code then list should be displayed.skipped
+Then User should verify after enter any letters or numbers in the country code list search bar related name or code displayed and selectable "India".skipped
+]]></system-out>
+</testcase>
+<testcase classname="Verifying RedBus SignUP &amp; Login Details" name="Verifying user enter the valid phone number then generate OTP and  button clickable - #1.1" time="0.006">
+<failure/>
+<system-out><![CDATA[
+Given User is on Redbus page................................................undefined
+When User should verify after click on Account option Login Side bar should be displayed.skipped
+Then User should verify after click on SignUP option then displayed on SignUP popup box "Login to get exciting offers".skipped
+Then User should enter the valid phone number "7305266403"..................skipped
+Then User should verify generate OTP and btn clickable using valid phone number then navigate to OTP menu "Enter the OTP we just sent you".skipped
+]]></system-out>
+</testcase>
+<testcase classname="Verifying RedBus SignUP &amp; Login Details" name="Verifying user enter the invalid phone number - #1.1" time="0.006">
+<failure/>
+<system-out><![CDATA[
+Given User is on Redbus page................................................undefined
+When User should verify after click on Account option Login Side bar should be displayed.skipped
+Then User should verify after click on SignUP option then displayed on SignUP popup box "Login to get exciting offers".skipped
+Then User should enter the invalid phone number "5657576748"................skipped
+Then User should verify enter invalid phone number displayed error message contains "Please enter a valid mobile number".skipped
+]]></system-out>
+</testcase>
+</testsuite>
